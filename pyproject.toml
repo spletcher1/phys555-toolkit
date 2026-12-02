@@ -1,0 +1,12 @@
+[project]
+name = "phys555-toolkit"
+version = "0.1.0"
+description = "Phys 555 starter project: environment check and first notebook"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "ipykernel>=6.29",
+]
+
+# NOTE for students: this dependency list is intentionally incomplete.
+# The environment check will tell you what's missing and how to add it.
