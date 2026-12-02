@@ -71,6 +71,5 @@ by end of day January 20).
 
 ## Finished early?
 
-Open **`HOMEWORK.md`** — the challenge notebook and the
-Claude-builds-it homework (required, due before the February 1 class)
-start right where the follow-along ends.
+Open **`HOMEWORK.md`** — the Claude-builds-it homework (required, due
+before the February 1 class) starts right where the follow-along ends.
